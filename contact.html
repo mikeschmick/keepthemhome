@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | FamilyWatch - Senior Monitoring Solutions</title>
+    <meta name="description" content="Get in touch with FamilyWatch to schedule your free consultation. We are here to answer your questions about senior monitoring solutions.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">FamilyWatch</a></h1>
+                    <p class="tagline">Professional installation of safety monitoring for elderly loved ones. No monthly fees - your family owns and controls everything.</p>
+                </div>
+                <nav class="main-nav">
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html" class="cta-button">Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Get Started Today</h1>
+        <p>Schedule your free consultation or ask us any questions</p>
+    </div>
+</section>
+
+<section class="contact-main">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-form-section">
+                <h2>Send Us a Message</h2>
+                <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                
+                <form id="contact-form" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Your Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Your Phone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="city">City/Area *</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="package">Interested In:</label>
+                        <select id="package" name="package">
+                            <option value="">Select a package (optional)</option>
+                            <option value="basic">Basic - Sensor Monitoring ($1,500)</option>
+                            <option value="standard">Standard - Peace of Mind ($2,000)</option>
+                            <option value="advanced">Advanced - Complete Safety ($3,000)</option>
+                            <option value="premium">Premium - Comprehensive Care ($5,000+)</option>
+                            <option value="unsure">Not sure - need guidance</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="concerns">Your Main Concerns:</label>
+                        <textarea id="concerns" name="concerns" rows="4" placeholder="Tell us about your situation and what concerns you most..."></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" name="consultation" value="yes" checked>
+                            I'd like to schedule a free consultation
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="button primary">Send Message</button>
+                </form>
+                
+                <div id="form-success" class="form-message success" style="display: none;">
+                    <p>✓ Thank you! We'll contact you within 24 hours.</p>
+                </div>
+                
+                <div id="form-error" class="form-message error" style="display: none;">
+                    <p>There was an error sending your message. Please call us directly at (555) 123-4567</p>
+                </div>
+            </div>
+            
+            <div class="contact-info-section">
+                <h2>Contact Information</h2>
+                
+                <div class="contact-method">
+                    <h3>📞 Phone</h3>
+                    <p><a href="tel:{{ site.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">(555) 123-4567</a></p>
+                    <p class="contact-note">Call or text - we respond quickly!</p>
+                </div>
+                
+                <div class="contact-method">
+                    <h3>✉️ Email</h3>
+                    <p><a href="mailto:info@familywatch.com">info@familywatch.com</a></p>
+                    <p class="contact-note">Typical response time: 4-12 hours</p>
+                </div>
+                
+                <div class="contact-method">
+                    <h3>📍 Service Area</h3>
+                    <p>Central Florida</p>
+                    <p class="contact-note">Same-day consultations available</p>
+                </div>
+                
+                <div class="contact-method">
+                    <h3>⏰ Availability</h3>
+                    <p>Monday - Friday: 8 AM - 6 PM<br>
+                    Saturday: 9 AM - 3 PM<br>
+                    Sunday: By appointment</p>
+                    <p class="contact-note">Emergency support available for existing clients</p>
+                </div>
+                
+                <div class="cta-box">
+                    <h3>Prefer to Talk?</h3>
+                    <p>Give us a call and we'll answer your questions right away.</p>
+                    <a href="tel:{{ site.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}" class="button secondary">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq-preview">
+    <div class="container">
+        <h2>Common Questions</h2>
+        
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>How quickly can you install?</h3>
+                <p>Most installations are scheduled within 3-5 business days of your consultation. For urgent situations, we can often accommodate same-week installation.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Do you offer financing?</h3>
+                <p>Yes! We offer flexible payment plans for the installation cost. Contact us to discuss options that work for your budget.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What if my loved one lives far from me?</h3>
+                <p>That's exactly why we created this service! You'll receive all alerts on your phone regardless of where you live. Many of our clients are caring for parents from out of state.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Can I cancel the monthly service?</h3>
+                <p>Yes, there are no long-term contracts. We do recommend keeping the service active for maximum benefit, but you can cancel anytime with 30 days notice.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>What if the internet goes out?</h3>
+                <p>The sensors store data locally and sync when connection is restored. For critical alerts, we recommend a cellular backup (can be added to any package).</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Will my parent know about the monitoring?</h3>
+                <p>We strongly encourage open communication with your loved one about the system. Many seniors appreciate the extra safety and peace of mind it provides their family.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="consultation-info">
+    <div class="container">
+        <h2>What to Expect at Your Free Consultation</h2>
+        
+        <div class="consultation-steps">
+            <div class="consult-step">
+                <h3>📋 Discovery</h3>
+                <p>We'll ask about your loved one's routine, your concerns, and what would give you peace of mind.</p>
+            </div>
+            
+            <div class="consult-step">
+                <h3>🏠 Assessment</h3>
+                <p>If in-person, we'll walk through the home to identify optimal sensor placement. Virtual consultations also available.</p>
+            </div>
+            
+            <div class="consult-step">
+                <h3>💡 Recommendations</h3>
+                <p>We'll suggest the package that best fits your needs and budget - no pressure, just honest advice.</p>
+            </div>
+            
+            <div class="consult-step">
+                <h3>❓ Questions</h3>
+                <p>All your questions answered. We want you to feel 100% confident before moving forward.</p>
+            </div>
+        </div>
+        
+        <p class="consultation-note"><strong>Duration:</strong> 30-45 minutes | <strong>Cost:</strong> FREE | <strong>Obligation:</strong> None</p>
+    </div>
+</section>
+
+<script>
+// Simple form handling (you'll need to set up Formspree or similar)
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    // Note: This is a placeholder. You'll need to:
+    // 1. Sign up for Formspree (free tier available)
+    // 2. Replace YOUR_FORM_ID in the form action with your actual form ID
+    // 3. Or implement your own form handling solution
+    
+    // The form will submit naturally to Formspree
+    // You can customize the success/error messages if needed
+});
+</script>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FamilyWatch</h3>
+                    <p>Professional monitoring solutions for your elderly loved ones using smart home technology.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@familywatch.com</p>
+                    <p>📍 Serving Central Florida</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="packages.html">Service Packages</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Get Started</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FamilyWatch. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+    document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+        document.querySelector('.main-nav ul').classList.toggle('show');
+    });
+    </script>
+</body>
+</html>
